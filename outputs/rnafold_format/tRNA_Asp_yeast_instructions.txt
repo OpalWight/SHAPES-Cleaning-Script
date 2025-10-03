@@ -1,0 +1,23 @@
+RNAfold Instructions for tRNA_Asp_yeast
+==================================================
+
+Files generated:
+  1. tRNA_Asp_yeast.fasta - Input sequence
+  2. tRNA_Asp_yeast_shape.dat - SHAPE data (2-column)
+  3. tRNA_Asp_yeast_shape_with_seq.dat - SHAPE data (3-column)
+
+RNAfold webserver usage:
+  1. Visit: http://rna.tbi.univie.ac.at/cgi-bin/RNAWebSuite/RNAfold.cgi
+  2. Paste sequence from tRNA_Asp_yeast.fasta
+  3. Upload SHAPE file: tRNA_Asp_yeast_shape.dat
+  4. Enable 'Use SHAPE reactivity data' option
+  5. Submit for structure prediction
+
+Command line usage:
+  RNAfold --shape=tRNA_Asp_yeast_shape.dat < tRNA_Asp_yeast.fasta
+
+SHAPE file format:
+  Column 1: Position (1-based)
+  Column 2: Reactivity (0-3 scale)
+  - Low (0-0.3): Likely paired
+  - High (>0.7): Likely unpaired

@@ -1,0 +1,23 @@
+RNAfold Instructions for ecoli_23S
+==================================================
+
+Files generated:
+  1. ecoli_23S.fasta - Input sequence in FASTA format
+  2. ecoli_23S_shape.dat - SHAPE data (3-column format)
+  3. ecoli_23S_shape_simple.dat - SHAPE data (2-column format)
+
+Command line usage:
+  RNAfold --shape=ecoli_23S_shape_simple.dat < ecoli_23S.fasta
+
+RNAfold webserver usage:
+  1. Go to: http://rna.tbi.univie.ac.at/cgi-bin/RNAWebSuite/RNAfold.cgi
+  2. Paste sequence from ecoli_23S.fasta
+  3. Upload SHAPE file: ecoli_23S_shape_simple.dat
+  4. Select 'Use SHAPE reactivity data' option
+  5. Submit for folding prediction
+
+SHAPE file format explanation:
+  Column 1: Position (1-based)
+  Column 2: Reactivity value (0-3, -999 for no data)
+  - Values near 0: Likely paired/constrained
+  - Values > 0.7: Likely unpaired/flexible
